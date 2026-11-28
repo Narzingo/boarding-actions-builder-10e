@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem name="Warhammer 40,000 10th Edition: Boarding Actions" id="sys-352e-adc2-7639-d6a0" authorName="Adapted for the Boarding Actions game mode by TBarker746" battleScribeVersion="2.03" revision="86" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem name="W40k V10 : Rico Style" id="sys-352e-adc2-7639-d6a0" authorName="Adapted for the Boarding Actions game mode by TBarker746" battleScribeVersion="2.03" revision="87" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Character" id="9cfd-1c32-585f-7d5c" hidden="false"/>
     <categoryEntry name="Epic Hero" id="4f3a-f0f7-6647-348d" hidden="false"/>
